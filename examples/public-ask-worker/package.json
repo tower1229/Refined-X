@@ -24,6 +24,11 @@
     "dev": "npx wrangler dev",
     "key:manage": "node scripts/manage-api-keys.mjs"
   },
+  "overrides": {
+    "miniflare": {
+      "ws": "8.23.2"
+    }
+  },
   "devDependencies": {
     "@modelcontextprotocol/client": "2.4.0",
     "@types/node": "24.3.0",
