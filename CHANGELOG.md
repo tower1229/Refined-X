@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.1.4] - 2026-12-16
+
+### Fixed
+
+- Center single-column articles on tablets and desktops, keep phone gutters unchanged, and align the heading, divider, body and footer.
+- Keep the article outline collapsible below 1140px and show a sticky sidebar on wider screens when an outline is available.
+
 ## [2.1.2] - 2026-10-30
 
 ### Fixed
